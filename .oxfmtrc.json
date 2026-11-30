@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "semi": false,
+  "singleQuote": true,
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    // Build artifacts
+    "site/plugins/*/index.js",
+    "site/plugins/*/index.css"
+  ]
+}

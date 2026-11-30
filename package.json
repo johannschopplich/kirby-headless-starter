@@ -6,13 +6,13 @@
     "build": "echo \"No build step\"",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "format": "prettier \"**/*.{css,html,js,json,md,ts,vue,yml}\" --write",
-    "format:check": "prettier \"**/*.{css,html,js,json,md,ts,vue,yml}\" --check"
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "eslint": "^10.15.0",
     "jiti": "^2.7.0",
-    "prettier": "^3.10.1"
+    "oxfmt": "^0.80.0"
   }
 }
