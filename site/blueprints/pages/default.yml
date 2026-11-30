@@ -12,7 +12,7 @@ status:
     text: The page is listed in the main menu
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 columns:
   main:

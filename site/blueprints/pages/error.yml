@@ -2,4 +2,4 @@ title: Error
 
 options:
   read: false
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'

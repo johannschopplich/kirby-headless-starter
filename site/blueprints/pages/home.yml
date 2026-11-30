@@ -4,7 +4,7 @@ icon: 🏠
 
 options:
   changeStatus: false
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 sections:
   content:

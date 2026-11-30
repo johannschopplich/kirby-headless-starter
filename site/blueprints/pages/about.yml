@@ -9,7 +9,7 @@ status:
 options:
   changeSlug: false
   delete: false
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 tabs:
   content:
@@ -21,8 +21,8 @@ tabs:
         type: layout
         layouts:
           - 1/1
-          - "1/2, 1/2"
-          - "1/3, 1/3, 1/3"
+          - '1/2, 1/2'
+          - '1/3, 1/3, 1/3'
   contact:
     icon: map
     label: Contact

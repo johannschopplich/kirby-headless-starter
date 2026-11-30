@@ -16,7 +16,7 @@ status:
     text: The note is online and listed in the blog
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 columns:
   - width: 2/3

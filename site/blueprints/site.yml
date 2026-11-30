@@ -1,5 +1,5 @@
 options:
-  preview: "{{ site.frontendUrl }}"
+  preview: '{{ site.frontendUrl }}'
 
 columns:
   - width: 1/2

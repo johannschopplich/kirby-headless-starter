@@ -3,7 +3,7 @@ title: Photos
 icon: 🖼
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 sections:
   drafts:

@@ -2,7 +2,7 @@ type: pages
 label: Photography
 parent: kirby.page("photography")
 size: small
-info: "{{ page.images.count }} image(s)"
+info: '{{ page.images.count }} image(s)'
 layout: cards
 template: album
 empty: No albums yet
