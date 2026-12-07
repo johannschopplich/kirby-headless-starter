@@ -23,6 +23,12 @@ return [
         'quality' => 80,
         'presets' => [
             'default' => ['format' => 'webp', 'quality' => 80],
+            'cover' => ['width' => 1200],
+            'gallery' => ['width' => 800],
+            'album-cover' => ['width' => 1024, 'height' => 1024],
+            'album-card' => ['width' => 400, 'height' => 500, 'crop' => true],
+            'note-cover' => ['width' => 1200, 'height' => 600, 'crop' => true],
+            'note-card' => ['width' => 320, 'height' => 180, 'crop' => true]
         ],
         'srcsets' => [
             'default' => [360, 720, 1024, 1280, 1536]
