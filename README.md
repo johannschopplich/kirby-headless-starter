@@ -33,6 +33,8 @@ This starter is built on the [Kirby Headless plugin](https://kirby.tools/docs/he
 
 ## Development
 
+Requires PHP 8.3 to 8.6 and [Composer](https://getcomposer.org).
+
 > [!TIP]
 > [📖 Read the documentation](https://kirby.tools/docs/headless/getting-started/installation)
 
