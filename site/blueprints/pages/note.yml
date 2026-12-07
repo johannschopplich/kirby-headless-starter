@@ -35,7 +35,7 @@ columns:
             time: true
             default: now
           author:
-            type: users
+            type: userpicker
           tags: true
       files:
         type: files

@@ -1,4 +1,4 @@
-type: files
+type: filepicker
 multiple: false
 query: page.images.template('image')
 uploads:
