@@ -7,10 +7,6 @@ return [
 
     'debug' => env('KIRBY_DEBUG', false),
 
-    'yaml' => [
-        'handler' => 'symfony'
-    ],
-
     'date' => [
         'handler' => 'intl'
     ],
@@ -19,10 +15,7 @@ return [
 
     'panel' => [
         'install' => env('KIRBY_PANEL_INSTALL', false),
-        'slug' => env('KIRBY_PANEL_SLUG', 'panel'),
-        'vue' => [
-            'compiler' => false
-        ]
+        'slug' => env('KIRBY_PANEL_SLUG', 'panel')
     ],
 
     'thumbs' => [
