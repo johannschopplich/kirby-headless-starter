@@ -671,25 +671,28 @@
         },
         {
             "name": "johannschopplich/kirby-headless",
-            "version": "8.4.0",
+            "version": "8.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johannschopplich/kirby-headless.git",
-                "reference": "269be7a902dc7a7951022f5ad17ea8dab0b7b1a3"
+                "reference": "c40a012347d5bfd8e129172120e9e06d0f566903"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johannschopplich/kirby-headless/zipball/269be7a902dc7a7951022f5ad17ea8dab0b7b1a3",
-                "reference": "269be7a902dc7a7951022f5ad17ea8dab0b7b1a3",
+                "url": "https://api.github.com/repos/johannschopplich/kirby-headless/zipball/c40a012347d5bfd8e129172120e9e06d0f566903",
+                "reference": "c40a012347d5bfd8e129172120e9e06d0f566903",
                 "shasum": ""
             },
             "require": {
                 "getkirby/composer-installer": "^1",
                 "php": ">=8.2"
             },
+            "conflict": {
+                "getkirby/kql": "<3.1"
+            },
             "require-dev": {
                 "getkirby/cms": "^5 || ^6",
-                "getkirby/kql": "^3",
+                "getkirby/kql": "^3.1 || ^4",
                 "phpunit/phpunit": "^13"
             },
             "type": "kirby-plugin",
@@ -723,7 +726,7 @@
             ],
             "support": {
                 "issues": "https://github.com/johannschopplich/kirby-headless/issues",
-                "source": "https://github.com/johannschopplich/kirby-headless/tree/v8.4.0"
+                "source": "https://github.com/johannschopplich/kirby-headless/tree/v8.5.0"
             },
             "funding": [
                 {
@@ -731,8 +734,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-07T10:06:00+00:00",
-            "published-time": "2026-12-07T10:06:14+00:00"
+            "time": "2026-12-08T08:28:32+00:00",
+            "published-time": "2026-12-08T08:28:49+00:00"
         },
         {
             "name": "laminas/laminas-escaper",
