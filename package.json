@@ -1,7 +1,7 @@
 {
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "build": "echo \"No build step\"",
     "lint": "eslint .",
@@ -11,8 +11,8 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.80.0"
+    "oxfmt": "^0.83.0"
   }
 }
