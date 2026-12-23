@@ -68,7 +68,7 @@ return [
     'headless' => [
         'globalRoutes' => true,
 
-        'token' => env('KIRBY_HEADLESS_API_TOKEN'),
+        'token' => env('KIRBY_HEADLESS_API_TOKEN', ''),
 
         'sitemap' => [
             'exclude' => [
