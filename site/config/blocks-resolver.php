@@ -4,6 +4,7 @@ use Kirby\Cms\Block;
 use Kirby\Cms\File;
 use Kirby\Cms\Html;
 use Kirby\Content\Field;
+use Kirby\Toolkit\Str;
 
 return [
     'files' => [
@@ -38,7 +39,10 @@ return [
                 return null;
             }
 
-            return Html::video($block->url()->value());
+            return Html::video($block->url()->value(), attr: [
+                'title' => Str::unhtml($block->caption()->or('Video')),
+                'loading' => 'lazy'
+            ]);
         }
     ]
 ];
